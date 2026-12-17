@@ -40,11 +40,9 @@ s — оклад; b — премия; h — часы; p — ставка за ч
 
 ### Тестирование
 <img width="570" height="323" alt="изображение" src="https://github.com/user-attachments/assets/5c488e22-3bcf-4172-a161-a8c653ba324a" />
-<img width="556" height="547" alt="изображение" src="https://github.com/user-attachments/assets/a79ffec2-63fb-4013-993c-dd25c3f3cc54" />
-<img width="589" height="385" alt="изображение" src="https://github.com/user-attachments/assets/df11d4b4-31db-4049-989b-cca70bbae38e" />
-
-
-
+<img width="638" height="747" alt="изображение" src="https://github.com/user-attachments/assets/b2e773da-345a-4ade-ad1f-8d5b09b7a38b" />
+<img width="410" height="375" alt="изображение" src="https://github.com/user-attachments/assets/e17dbbcc-7552-4136-bbbf-8a4ae34b9d69" />
+<img width="588" height="318" alt="изображение" src="https://github.com/user-attachments/assets/c465d051-cba2-4864-aa03-560deaae7ec8" />
 
 
 # Задание 2
@@ -65,6 +63,10 @@ s — оклад; b — премия; h — часы; p — ставка за ч
 8) Для демонстрации корректной очистки вызвать `staff.clear()`: `std::unique_ptr` сам удаляет объекты, а виртуальный деструктор обеспечивает правильное удаление через указатель на базовый класс. После очистки вывести размер коллекции и повторно вызвать `ProcessStaff` для пустой коллекции.
 
 ### Тестирование
+<img width="625" height="678" alt="изображение" src="https://github.com/user-attachments/assets/a948e610-1111-4437-b127-f67cae88791c" />
+<img width="893" height="705" alt="изображение" src="https://github.com/user-attachments/assets/fa880e3c-ee59-4407-8623-4a7c56bcdec6" />
+<img width="1007" height="622" alt="изображение" src="https://github.com/user-attachments/assets/bfd6c3a7-60cc-4c1a-870f-0392ae4bbc80" />
+<img width="647" height="599" alt="изображение" src="https://github.com/user-attachments/assets/e9102522-45f8-4b90-862d-7799a302c3e5" />
 
 
 # Задание 3
@@ -85,6 +87,10 @@ s — оклад; b — премия; h — часы; p — ставка за ч
 5) Для проверки написана вспомогательная шаблонная функция `ShowCount`, которая выводит вектор, искомое значение и результат. В `RunTask3` пользователь выбирает тип (`int`, `double`, `std::string`), вводит количество элементов (от 0 до 100), сами элементы и искомое значение `x`. Для всех введённых значений выполняется проверка корректности. Благодаря этому функция проверяется на пустом векторе, одном элементе и повторяющихся элементах.
 
 ### Тестирование
+<img width="695" height="544" alt="изображение" src="https://github.com/user-attachments/assets/5f8f1648-3fbe-41fc-97e6-e734dd2967ff" />
+<img width="583" height="496" alt="изображение" src="https://github.com/user-attachments/assets/6d5e8bf6-9f80-4e0c-9352-1ff81399fb1d" />
+<img width="629" height="579" alt="изображение" src="https://github.com/user-attachments/assets/25483d9e-a88c-475b-8edc-465b42983940" />
+<img width="718" height="508" alt="изображение" src="https://github.com/user-attachments/assets/bc6f4afa-1416-45ea-98a3-ea05f5e04373" />
 
 
 # Задание 4
@@ -111,3 +117,10 @@ s — оклад; b — премия; h — часы; p — ставка за ч
 7) В функции `RunTask4` пользователь выбирает тип элементов (`int`, `std::string`, `Record`). Для каждого типа запускается шаблонная функция `RunListMenu`, в которой доступны операции `add`, `remove`, `contains`, `print`, а также `size` и `empty`. Значения вводятся с клавиатуры с проверкой корректности (для `Record` - `id` и название). Так можно добавить не менее пяти элементов, включая повтор, удалить существующий и несуществующий элемент, проверить пустой список.
 
 ### Тестирование
+<img width="752" height="739" alt="изображение" src="https://github.com/user-attachments/assets/ca5fdc71-11ba-4ce3-994f-3b20cfeadaa3" />
+<img width="810" height="740" alt="изображение" src="https://github.com/user-attachments/assets/1fe31882-3d7c-459f-aeff-b2eb0b74e10e" />
+<img width="945" height="791" alt="изображение" src="https://github.com/user-attachments/assets/bb297aac-d4b7-4f5b-96d5-6ac5792e1e05" />
+<img width="712" height="130" alt="изображение" src="https://github.com/user-attachments/assets/e811bee5-7d4c-423a-ad12-061b0f45af40" />
+
+
+
