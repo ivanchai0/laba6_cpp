@@ -39,6 +39,12 @@ s — оклад; b — премия; h — часы; p — ставка за ч
 6) В функции `RunTask1` ввести с клавиатуры данные одного окладника, одного почасового сотрудника и одного сдельщика (с проверкой ввода), создать по одному объекту каждого класса и вывести сведения о каждом.
 
 ### Тестирование
+<img width="570" height="323" alt="изображение" src="https://github.com/user-attachments/assets/5c488e22-3bcf-4172-a161-a8c653ba324a" />
+<img width="556" height="547" alt="изображение" src="https://github.com/user-attachments/assets/a79ffec2-63fb-4013-993c-dd25c3f3cc54" />
+<img width="589" height="385" alt="изображение" src="https://github.com/user-attachments/assets/df11d4b4-31db-4049-989b-cca70bbae38e" />
+
+
+
 
 
 # Задание 2
